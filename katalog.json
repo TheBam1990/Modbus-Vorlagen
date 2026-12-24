@@ -58,6 +58,18 @@
           "register_count": 13
         }
       ]
+    },
+    {
+      "directory": "RS485-Rauchsensor-Yilin",
+      "manufacturer": "Dongguan Yilin Trading Co., Ltd. (Aufdruck)",
+      "model": "RS-485 Smoke sensor (rot/schwarz/gelb/grün)",
+      "profiles": [
+        {
+          "file": "holding-registers.tsv",
+          "function_code": 3,
+          "register_count": 70
+        }
+      ]
     }
   ]
 }

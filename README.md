@@ -8,6 +8,7 @@ Deutsche Gerätebeschreibungen, Registerprofile und **TSV-Importdateien für den
 | TytanQ aREX / Arex TQ | [Arex-TQ](./Arex-TQ/) | bereitgestelltes Herstellerprotokoll V2.9 |
 | Kries IKI-50 | [Kries-IKI-50](./Kries-IKI-50/) | Modbus-Anhang vom 24.10.2022; Kernmesswerte/Status |
 | RS485-Rauchmelder | [RS485-Rauchmelder](./RS485-Rauchmelder/) | Produktgrafiken und Lese-/Alarmtest vom 24.12.2026 |
+| RS-485-Rauchsensor mit Yilin-Aufdruck | [RS485-Rauchsensor-Yilin](./RS485-Rauchsensor-Yilin/) | Anschlussaufdruck und direkter Modbus-Lesetest |
 
 ## Adressen – bitte zuerst lesen
 
