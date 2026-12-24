@@ -1,0 +1,296 @@
+{
+  "manufacturer": "Eletechsup",
+  "model": "R4D7G04",
+  "connection": {
+    "transport": "Modbus RTU über RS-485; getestet über Modbus-TCP-Gateway",
+    "unit_id_tested": 1,
+    "baudrate_tested": 9600,
+    "data_bits": 8,
+    "stop_bits": 1,
+    "parity": "N"
+  },
+  "sources": [
+    {
+      "url": "https://485io.com/eletechsup/R4D7G04-1.rar",
+      "description": "Originalhandbuch und Modbus-Registertabelle"
+    },
+    {
+      "description": "Lesender Direkt- und ioBroker-Test am angeschlossenen Modul"
+    }
+  ],
+  "addressing": "zero-based-protocol-address; ioBroker showAliases=false",
+  "profiles": [
+    {
+      "file": "holding-registers.tsv",
+      "function_code": 3,
+      "registers": [
+        {
+          "address": 128,
+          "name": "Relais_Statusmaske",
+          "description": "Bits 0 bis 3 entsprechen Relais 1 bis 4",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 144,
+          "name": "DI_Statusmaske",
+          "description": "Bit 0 entspricht DI1, Bit 1 entspricht DI2",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 160,
+          "name": "I1_Strom",
+          "description": "Analogeingang I1 mit Nennbereich 0 bis 20 mA",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "mA",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 161,
+          "name": "V1_Spannung",
+          "description": "Analogeingang V1 mit Nennbereich 0 bis 10 V",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "V",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 162,
+          "name": "V2_Spannung",
+          "description": "Analogeingang V2 mit Nennbereich 0 bis 24 V",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "V",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 192,
+          "name": "I1_Korrekturfaktor",
+          "description": "Korrekturkoeffizient I1, 1000 entspricht 1,000",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.001,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 193,
+          "name": "V1_Korrekturfaktor",
+          "description": "Korrekturkoeffizient V1, 1000 entspricht 1,000",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.001,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 194,
+          "name": "V2_Korrekturfaktor",
+          "description": "Korrekturkoeffizient V2, 1000 entspricht 1,000",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.001,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 246,
+          "name": "Analog_AutoReport",
+          "description": "Intervall der automatischen Meldung der Analogeingänge, 0 bedeutet Abfragebetrieb",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "s",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 247,
+          "name": "Diagnose_R247_Rohwert",
+          "description": "Antwort im Lesescan; Bedeutung offen",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 248,
+          "name": "DI_AutoReport",
+          "description": "Intervall der automatischen Meldung der Digitaleingänge, 0 bedeutet Abfragebetrieb",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "s",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 249,
+          "name": "Diagnose_R249_Rohwert",
+          "description": "Antwort im Lesescan; Bedeutung offen",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 250,
+          "name": "DI_DO_Verknuepfung",
+          "description": "Verknüpfungsmodus von Digitaleingängen und Relais, 0 bedeutet unabhängig",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 252,
+          "name": "Antwortverzoegerung",
+          "description": "Eingestellte Verzögerung in 40-ms-Schritten",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 40,
+          "offset": 0,
+          "unit": "ms",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 253,
+          "name": "Geraeteadresse",
+          "description": "RS-485-Teilnehmeradresse",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 254,
+          "name": "Baudratencode",
+          "description": "Kommunikationsgeschwindigkeit als Code, 3 entspricht 9600 Baud",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        },
+        {
+          "address": 255,
+          "name": "Paritaetscode",
+          "description": "Parität: 0 = keine, 1 = gerade, 2 = ungerade",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": false,
+          "writable": false
+        }
+      ]
+    },
+    {
+      "file": "input-registers.tsv",
+      "function_code": 4,
+      "registers": [
+        {
+          "address": 0,
+          "name": "I1_Strom",
+          "description": "Analogeingang I1 mit Nennbereich 0 bis 20 mA",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "mA",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 1,
+          "name": "V1_Spannung",
+          "description": "Analogeingang V1 mit Nennbereich 0 bis 10 V",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "V",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 2,
+          "name": "V2_Spannung",
+          "description": "Analogeingang V2 mit Nennbereich 0 bis 24 V",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "V",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        }
+      ]
+    }
+  ]
+}

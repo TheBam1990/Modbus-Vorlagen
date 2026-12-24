@@ -1,0 +1,18 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+128	Relais_Statusmaske	Bits 0 bis 3 entsprechen Relais 1 bis 4		uint16be	1	1	0		value		true	false	false	false
+144	DI_Statusmaske	Bit 0 entspricht DI1, Bit 1 entspricht DI2		uint16be	1	1	0		value		true	false	false	false
+160	I1_Strom	Analogeingang I1 mit Nennbereich 0 bis 20 mA	mA	uint16be	1	0.01	0		value		true	false	false	false
+161	V1_Spannung	Analogeingang V1 mit Nennbereich 0 bis 10 V	V	uint16be	1	0.01	0		value		true	false	false	false
+162	V2_Spannung	Analogeingang V2 mit Nennbereich 0 bis 24 V	V	uint16be	1	0.01	0		value		true	false	false	false
+192	I1_Korrekturfaktor	Korrekturkoeffizient I1, 1000 entspricht 1,000		uint16be	1	0.001	0		value		false	false	false	false
+193	V1_Korrekturfaktor	Korrekturkoeffizient V1, 1000 entspricht 1,000		uint16be	1	0.001	0		value		false	false	false	false
+194	V2_Korrekturfaktor	Korrekturkoeffizient V2, 1000 entspricht 1,000		uint16be	1	0.001	0		value		false	false	false	false
+246	Analog_AutoReport	Intervall der automatischen Meldung der Analogeingänge, 0 bedeutet Abfragebetrieb	s	uint16be	1	1	0		value		false	false	false	false
+247	Diagnose_R247_Rohwert	Antwort im Lesescan; Bedeutung offen		uint16be	1	1	0		value		false	false	false	false
+248	DI_AutoReport	Intervall der automatischen Meldung der Digitaleingänge, 0 bedeutet Abfragebetrieb	s	uint16be	1	1	0		value		false	false	false	false
+249	Diagnose_R249_Rohwert	Antwort im Lesescan; Bedeutung offen		uint16be	1	1	0		value		false	false	false	false
+250	DI_DO_Verknuepfung	Verknüpfungsmodus von Digitaleingängen und Relais, 0 bedeutet unabhängig		uint16be	1	1	0		value		false	false	false	false
+252	Antwortverzoegerung	Eingestellte Verzögerung in 40-ms-Schritten	ms	uint16be	1	40	0		value		false	false	false	false
+253	Geraeteadresse	RS-485-Teilnehmeradresse		uint16be	1	1	0		value		false	false	false	false
+254	Baudratencode	Kommunikationsgeschwindigkeit als Code, 3 entspricht 9600 Baud		uint16be	1	1	0		value		false	false	false	false
+255	Paritaetscode	Parität: 0 = keine, 1 = gerade, 2 = ungerade		uint16be	1	1	0		value		false	false	false	false

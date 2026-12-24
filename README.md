@@ -9,6 +9,7 @@ Deutsche Gerätebeschreibungen, Registerprofile und **TSV-Importdateien für den
 | Kries IKI-50 | [Kries-IKI-50](./Kries-IKI-50/) | Modbus-Anhang vom 24.10.2022; Kernmesswerte/Status |
 | RS485-Rauchmelder | [RS485-Rauchmelder](./RS485-Rauchmelder/) | Produktgrafiken und Lese-/Alarmtest vom 24.12.2026 |
 | RS-485-Rauchsensor mit Yilin-Aufdruck | [RS485-Rauchsensor-Yilin](./RS485-Rauchsensor-Yilin/) | Anschlussaufdruck und direkter Modbus-Lesetest |
+| Eletechsup R4D7G04 | [Eletechsup-R4D7G04](./Eletechsup-R4D7G04/) | Hersteller-Registerliste und Live-Lesetest |
 
 ## Adressen – bitte zuerst lesen
 

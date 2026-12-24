@@ -1,0 +1,4 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+0	I1_Strom	Analogeingang I1 mit Nennbereich 0 bis 20 mA	mA	uint16be	1	0.01	0		value		true	false	false	false
+1	V1_Spannung	Analogeingang V1 mit Nennbereich 0 bis 10 V	V	uint16be	1	0.01	0		value		true	false	false	false
+2	V2_Spannung	Analogeingang V2 mit Nennbereich 0 bis 24 V	V	uint16be	1	0.01	0		value		true	false	false	false
