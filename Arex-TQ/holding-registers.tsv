@@ -1,0 +1,173 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+2	R0002_Alarmregister_siehe_3_1	Alarmregister – siehe 3.1		uint16be	1	1	0		value		true	false	false	false
+3	R0003_Baudrate_9600_19200_o_38400	Baudrate 9600, 19200 o. 38400		uint16be	1	1	0		value		true	false	false	false
+4	R0004_Seriennummer	Seriennummer		uint32be	2	1	0		value		true	false	false	false
+6	R0006_Modbus_Gerate_ID_1_247	Modbus Geräte ID (1-247)		uint16be	1	1	0		value		true	false	false	false
+7	R0007_Statusregister_0_siehe_3_2	Statusregister 0 – siehe 3.2		uint16be	1	1	0		value		true	false	false	false
+8	R0008_CallTimeout_Intern	CallTimeout - Intern		uint16be	1	1	0		value		true	false	false	false
+9	R0009_MsgTimeout_Intern	MsgTimeout - Intern		uint16be	1	1	0		value		true	false	false	false
+10	R0010_Aktueller_Alarmstatus_siehe_3_3	Aktueller Alarmstatus - siehe 3.3		uint16be	1	1	0		value		true	false	false	false
+11	R0011_Letzter_Alarmstatus_siehe_3_3	Letzter Alarmstatus - siehe 3.3		uint16be	1	1	0		value		true	false	false	false
+12	R0012_Temperaturalarmgrenze_F1	Temperaturalarmgrenze F1	°C	int16be	1	1.0	0		value		true	false	false	false
+13	R0013_Temperaturalarmgrenze_F2	Temperaturalarmgrenze F2	°C	int16be	1	1.0	0		value		true	false	false	false
+14	R0014_Temperaturalarmgrenze_F3	Temperaturalarmgrenze F3	°C	int16be	1	1.0	0		value		true	false	false	false
+15	R0015_Temp_Alarmgradient_F1_5C_min	Temp.-Alarmgradient F1 - 5°C/min	°C/min	int16be	1	1.0	0		value		true	false	false	false
+16	R0016_Temp_Alarmgradient_F2_5C_min	Temp.-Alarmgradient F2 - 5°C/min	°C/min	int16be	1	1.0	0		value		true	false	false	false
+17	R0017_Temp_Alarmgradient_F3_5C_min	Temp.-Alarmgradient F3 - 5°C/min	°C/min	int16be	1	1.0	0		value		true	false	false	false
+18	R0018_Aktuelle_Temperatur_F1	Aktuelle Temperatur F1	°C	int16be	1	1.0	0		value		true	false	false	false
+19	R0019_Aktuelle_Temperatur_F2	Aktuelle Temperatur F2	°C	int16be	1	1.0	0		value		true	false	false	false
+20	R0020_Aktuelle_Temperatur_F3	Aktuelle Temperatur F3	°C	int16be	1	1.0	0		value		true	false	false	false
+21	R0021_Maximal_Temperatur_F1	Maximal Temperatur F1	°C	int16be	1	1.0	0		value		true	false	false	false
+22	R0022_Maximal_Temperatur_F2	Maximal Temperatur F2	°C	int16be	1	1.0	0		value		true	false	false	false
+23	R0023_Maximal_Temperatur_F3	Maximal Temperatur F3	°C	int16be	1	1.0	0		value		true	false	false	false
+47	R0047_Uberspannungswert_Alarm_on	Überspannungswert Alarm - on	V	uint16be	1	1.0	0		value		true	false	false	false
+48	R0048_Uberspannungswert_Alarm_off	Überspannungswert Alarm - off	V	uint16be	1	1.0	0		value		true	false	false	false
+49	R0049_Unterspannungswert_Alarm_on	Unterspannungswert Alarm - on	V	uint16be	1	1.0	0		value		true	false	false	false
+50	R0050_Unterspannungswert_Alarm_off	Unterspannungswert Alarm - off	V	uint16be	1	1.0	0		value		true	false	false	false
+51	R0051_Uberstromwert_Alarm_on	Überstromwert Alarm - on	A	uint16be	1	0.1	0		value		true	false	false	false
+52	R0052_Uberstromwert_Alarm_off	Überstromwert Alarm - off	A	uint16be	1	0.1	0		value		true	false	false	false
+53	R0053_Unterstromwert_Alarm_on	Unterstromwert Alarm - on	A	uint16be	1	0.1	0		value		true	false	false	false
+54	R0054_Unterstromwert_Alarm_off	Unterstromwert Alarm - off	A	uint16be	1	0.1	0		value		true	false	false	false
+55	R0055_CPU_Seriennummer_Word_1	CPU-Seriennummer Word 1		uint16be	1	1	0		value		true	false	false	false
+56	R0056_CPU_Seriennummer_Word_2	CPU-Seriennummer Word 2		uint16be	1	1	0		value		true	false	false	false
+57	R0057_CPU_Seriennummer_Word_3	CPU-Seriennummer Word 3		uint16be	1	1	0		value		true	false	false	false
+58	R0058_CPU_Seriennummer_Word_4	CPU-Seriennummer Word 4		uint16be	1	1	0		value		true	false	false	false
+59	R0059_CPU_Seriennummer_Word_5	CPU-Seriennummer Word 5		uint16be	1	1	0		value		true	false	false	false
+64	R0064_Temp_Historie_F1_in_0_10_Min_Element_0	Temp. Historie F1 in 0-10 Min. – Element 0	°C	int16be	1	1.0	0		value		true	false	false	false
+65	R0065_Temp_Historie_F1_in_0_10_Min_Element_1	Temp. Historie F1 in 0-10 Min. – Element 1	°C	int16be	1	1.0	0		value		true	false	false	false
+66	R0066_Temp_Historie_F1_in_0_10_Min_Element_2	Temp. Historie F1 in 0-10 Min. – Element 2	°C	int16be	1	1.0	0		value		true	false	false	false
+67	R0067_Temp_Historie_F1_in_0_10_Min_Element_3	Temp. Historie F1 in 0-10 Min. – Element 3	°C	int16be	1	1.0	0		value		true	false	false	false
+68	R0068_Temp_Historie_F1_in_0_10_Min_Element_4	Temp. Historie F1 in 0-10 Min. – Element 4	°C	int16be	1	1.0	0		value		true	false	false	false
+69	R0069_Temp_Historie_F1_in_0_10_Min_Element_5	Temp. Historie F1 in 0-10 Min. – Element 5	°C	int16be	1	1.0	0		value		true	false	false	false
+70	R0070_Temp_Historie_F1_in_0_10_Min_Element_6	Temp. Historie F1 in 0-10 Min. – Element 6	°C	int16be	1	1.0	0		value		true	false	false	false
+71	R0071_Temp_Historie_F1_in_0_10_Min_Element_7	Temp. Historie F1 in 0-10 Min. – Element 7	°C	int16be	1	1.0	0		value		true	false	false	false
+72	R0072_Temp_Historie_F1_in_0_10_Min_Element_8	Temp. Historie F1 in 0-10 Min. – Element 8	°C	int16be	1	1.0	0		value		true	false	false	false
+73	R0073_Temp_Historie_F1_in_0_10_Min_Element_9	Temp. Historie F1 in 0-10 Min. – Element 9	°C	int16be	1	1.0	0		value		true	false	false	false
+74	R0074_Temp_Historie_F1_in_0_10_Min_Element_10	Temp. Historie F1 in 0-10 Min. – Element 10	°C	int16be	1	1.0	0		value		true	false	false	false
+75	R0075_Zeit_in_Minuten_seit_Temp_Alarm	Zeit in Minuten seit Temp. Alarm	min	int16be	1	1.0	0		value		true	false	false	false
+80	R0080_Temp_Historie_F2_in_0_10_Min_Element_0	Temp. Historie F2 in 0-10 Min. – Element 0	°C	int16be	1	1.0	0		value		true	false	false	false
+81	R0081_Temp_Historie_F2_in_0_10_Min_Element_1	Temp. Historie F2 in 0-10 Min. – Element 1	°C	int16be	1	1.0	0		value		true	false	false	false
+82	R0082_Temp_Historie_F2_in_0_10_Min_Element_2	Temp. Historie F2 in 0-10 Min. – Element 2	°C	int16be	1	1.0	0		value		true	false	false	false
+83	R0083_Temp_Historie_F2_in_0_10_Min_Element_3	Temp. Historie F2 in 0-10 Min. – Element 3	°C	int16be	1	1.0	0		value		true	false	false	false
+84	R0084_Temp_Historie_F2_in_0_10_Min_Element_4	Temp. Historie F2 in 0-10 Min. – Element 4	°C	int16be	1	1.0	0		value		true	false	false	false
+85	R0085_Temp_Historie_F2_in_0_10_Min_Element_5	Temp. Historie F2 in 0-10 Min. – Element 5	°C	int16be	1	1.0	0		value		true	false	false	false
+86	R0086_Temp_Historie_F2_in_0_10_Min_Element_6	Temp. Historie F2 in 0-10 Min. – Element 6	°C	int16be	1	1.0	0		value		true	false	false	false
+87	R0087_Temp_Historie_F2_in_0_10_Min_Element_7	Temp. Historie F2 in 0-10 Min. – Element 7	°C	int16be	1	1.0	0		value		true	false	false	false
+88	R0088_Temp_Historie_F2_in_0_10_Min_Element_8	Temp. Historie F2 in 0-10 Min. – Element 8	°C	int16be	1	1.0	0		value		true	false	false	false
+89	R0089_Temp_Historie_F2_in_0_10_Min_Element_9	Temp. Historie F2 in 0-10 Min. – Element 9	°C	int16be	1	1.0	0		value		true	false	false	false
+90	R0090_Temp_Historie_F2_in_0_10_Min_Element_10	Temp. Historie F2 in 0-10 Min. – Element 10	°C	int16be	1	1.0	0		value		true	false	false	false
+91	R0091_Zeit_in_Minuten_seit_Temp_Alarm	Zeit in Minuten seit Temp. Alarm	min	int16be	1	1.0	0		value		true	false	false	false
+96	R0096_Temp_Historie_F3_in_0_10_Minuten_Element_0	Temp. Historie F3 in 0-10 Minuten – Element 0	°C	int16be	1	1.0	0		value		true	false	false	false
+97	R0097_Temp_Historie_F3_in_0_10_Minuten_Element_1	Temp. Historie F3 in 0-10 Minuten – Element 1	°C	int16be	1	1.0	0		value		true	false	false	false
+98	R0098_Temp_Historie_F3_in_0_10_Minuten_Element_2	Temp. Historie F3 in 0-10 Minuten – Element 2	°C	int16be	1	1.0	0		value		true	false	false	false
+99	R0099_Temp_Historie_F3_in_0_10_Minuten_Element_3	Temp. Historie F3 in 0-10 Minuten – Element 3	°C	int16be	1	1.0	0		value		true	false	false	false
+100	R0100_Temp_Historie_F3_in_0_10_Minuten_Element_4	Temp. Historie F3 in 0-10 Minuten – Element 4	°C	int16be	1	1.0	0		value		true	false	false	false
+101	R0101_Temp_Historie_F3_in_0_10_Minuten_Element_5	Temp. Historie F3 in 0-10 Minuten – Element 5	°C	int16be	1	1.0	0		value		true	false	false	false
+102	R0102_Temp_Historie_F3_in_0_10_Minuten_Element_6	Temp. Historie F3 in 0-10 Minuten – Element 6	°C	int16be	1	1.0	0		value		true	false	false	false
+103	R0103_Temp_Historie_F3_in_0_10_Minuten_Element_7	Temp. Historie F3 in 0-10 Minuten – Element 7	°C	int16be	1	1.0	0		value		true	false	false	false
+104	R0104_Temp_Historie_F3_in_0_10_Minuten_Element_8	Temp. Historie F3 in 0-10 Minuten – Element 8	°C	int16be	1	1.0	0		value		true	false	false	false
+105	R0105_Temp_Historie_F3_in_0_10_Minuten_Element_9	Temp. Historie F3 in 0-10 Minuten – Element 9	°C	int16be	1	1.0	0		value		true	false	false	false
+106	R0106_Temp_Historie_F3_in_0_10_Minuten_Element_10	Temp. Historie F3 in 0-10 Minuten – Element 10	°C	int16be	1	1.0	0		value		true	false	false	false
+107	R0107_Zeit_in_Minuten_seit_Temp_Alarm	Zeit in Minuten seit Temp. Alarm	min	int16be	1	1.0	0		value		true	false	false	false
+128	R0128_TimeStamp_High_Word	TimeStamp High Word		uint16be	1	1	0		value		true	false	false	false
+129	R0129_TimeStamp_Low_Word	TimeStamp Low Word		uint16be	1	1	0		value		true	false	false	false
+132	R0132_Spannung_L1	Spannung L1	V	uint16be	1	1.0	0		value		true	false	false	false
+133	R0133_Spannung_L2	Spannung L2	V	uint16be	1	1.0	0		value		true	false	false	false
+134	R0134_Spannung_L3	Spannung L3	V	uint16be	1	1.0	0		value		true	false	false	false
+135	R0135_Netzfrequenz	Netzfrequenz	Hz	uint16be	1	0.1	0		value		true	false	false	false
+136	R0136_Phasendifferenz_Spannung_L1_L2	Phasendifferenz Spannung L1-L2	°	uint16be	1	1.0	0		value		true	false	false	false
+137	R0137_Phasendifferenz_Spannung_L1_L3	Phasendifferenz Spannung L1-L3	°	uint16be	1	1.0	0		value		true	false	false	false
+138	R0138_Asymmetrie_Spannung	Asymmetrie Spannung	%	uint16be	1	1.0	0		value		true	false	false	false
+139	R0139_Drehrichtung	Drehrichtung		uint16be	1	1	0		value		true	false	false	false
+142	R0142_Strom_L1	Strom L1	A	uint16be	1	0.1	0		value		true	false	false	false
+143	R0143_Strom_L2	Strom L2	A	uint16be	1	0.1	0		value		true	false	false	false
+144	R0144_Strom_L3	Strom L3	A	uint16be	1	0.1	0		value		true	false	false	false
+256	R0256_L1_L2_L3_Wirkenergie_Bezug	L1+L2+L3 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+258	R0258_L1_L2_L3_Wirkenergie_Einspeisung	L1+L2+L3 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+260	R0260_L1_Wirkenergie_Bezug	L1 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+262	R0262_L2_Wirkenergie_Bezug	L2 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+264	R0264_L3_Wirkenergie_Bezug	L3 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+266	R0266_L1_Wirkenergie_Einspeisung	L1 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+268	R0268_L2_Wirkenergie_Einspeisung	L2 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+270	R0270_L3_Wirkenergie_Einspeisung	L3 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+272	R0272_L1_Blindenergie_Induktiv	L1 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+274	R0274_L2_Blindenergie_Induktiv	L2 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+276	R0276_L3_Blindenergie_Induktiv	L3 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+278	R0278_L1_Blindenergie_Kapazitiv	L1 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+280	R0280_L2_Blindenergie_Kapazitiv	L2 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+282	R0282_L3_Blindenergie_Kapazitiv	L3 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+284	R0284_L1_Scheinenergie	L1 Scheinenergie	kVAh	uint32be	2	0.001	0		value		true	false	false	false
+286	R0286_L2_Scheinenergie	L2 Scheinenergie	kVAh	uint32be	2	0.001	0		value		true	false	false	false
+288	R0288_L3_Scheinenergie	L3 Scheinenergie	kVAh	uint32be	2	0.001	0		value		true	false	false	false
+512	R0512_L1_L2_L3_Wirkenergie_Bezug	L1+L2+L3 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+514	R0514_L1_L2_L3_Wirkenergie_Einspeisung	L1+L2+L3 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+516	R0516_L1_Wirkenergie_Bezug	L1 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+518	R0518_L2_Wirkenergie_Bezug	L2 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+520	R0520_L3_Wirkenergie_Bezug	L3 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+522	R0522_L1_Wirkenergie_Einspeisung	L1 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+524	R0524_L2_Wirkenergie_Einspeisung	L2 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+526	R0526_L3_Wirkenergie_Einspeisung	L3 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+528	R0528_L1_Blindenergie_Induktiv	L1 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+530	R0530_L2_Blindenergie_Induktiv	L2 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+532	R0532_L3_Blindenergie_Induktiv	L3 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+534	R0534_L1_Blindenergie_Kapazitiv	L1 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+536	R0536_L2_Blindenergie_Kapazitiv	L2 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+538	R0538_L3_Blindenergie_Kapazitiv	L3 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+540	R0540_L1_Scheinenergie	L1 Scheinenergie	kVAh	uint32be	2	0.001	0		value		true	false	false	false
+542	R0542_L2_Scheinenergie	L2 Scheinenergie	kVAh	uint32be	2	0.001	0		value		true	false	false	false
+544	R0544_L3_Scheinenergie	L3 Scheinenergie	kVAh	uint32be	2	0.001	0		value		true	false	false	false
+546	R0546_L1_Wirkleistung_0_Bezug_0_Einsp	L1 Wirkleistung - >0 Bezug; <0 Einsp.	W	int32be	2	1.0	0		value		true	false	false	false
+548	R0548_L2_Wirkleistung_0_Bezug_0_Einsp	L2 Wirkleistung - >0 Bezug; <0 Einsp.	W	int32be	2	1.0	0		value		true	false	false	false
+550	R0550_L3_Wirkleistung_0_Bezug_0_Einsp	L3 Wirkleistung - >0 Bezug; <0 Einsp.	W	int32be	2	1.0	0		value		true	false	false	false
+552	R0552_L1_Blindleistung_0_induktiv_0_kap	L1 Blindleistung - >0 induktiv; <0 kap.	var	int32be	2	1.0	0		value		true	false	false	false
+554	R0554_L2_Blindleistung_0_induktiv_0_kap	L2 Blindleistung - >0 induktiv; <0 kap.	var	int32be	2	1.0	0		value		true	false	false	false
+556	R0556_L3_Blindleistung_0_induktiv_0_kap	L3 Blindleistung - >0 induktiv; <0 kap.	var	int32be	2	1.0	0		value		true	false	false	false
+558	R0558_L1_Scheinleistung	L1 Scheinleistung	VA	int32be	2	1.0	0		value		true	false	false	false
+560	R0560_L2_Scheinleistung	L2 Scheinleistung	VA	int32be	2	1.0	0		value		true	false	false	false
+562	R0562_L3_Scheinleistung	L3 Scheinleistung	VA	int32be	2	1.0	0		value		true	false	false	false
+564	R0564_L1_Strom	L1 Strom	A	int32be	2	0.001	0		value		true	false	false	false
+566	R0566_L1_Spannung	L1 Spannung	V	int32be	2	0.001	0		value		true	false	false	false
+570	R0570_L2_Strom	L2 Strom	A	int32be	2	0.001	0		value		true	false	false	false
+572	R0572_L2_Spannung	L2 Spannung	V	int32be	2	0.001	0		value		true	false	false	false
+576	R0576_L3_Strom	L3 Strom	A	int32be	2	0.001	0		value		true	false	false	false
+578	R0578_L3_Spannung	L3 Spannung	V	int32be	2	0.001	0		value		true	false	false	false
+584	R0584_Summe_Wirkleistung	Summe Wirkleistung	W	int32be	2	1.0	0		value		true	false	false	false
+586	R0586_L1_Temperatur	L1 Temperatur	°C	int32be	2	1.0	0		value		true	false	false	false
+588	R0588_L2_Temperatur	L2 Temperatur	°C	int32be	2	1.0	0		value		true	false	false	false
+590	R0590_L3_Temperatur	L3 Temperatur	°C	int32be	2	1.0	0		value		true	false	false	false
+598	R0598_Status_2_siehe_3_4	Status 2 - siehe 3.4		uint32be	2	1	0		value		true	false	false	false
+600	R0600_L1_Frequenz	L1 Frequenz	Hz	int32be	2	0.1	0		value		true	false	false	false
+602	R0602_L2_Frequenz	L2 Frequenz	Hz	int32be	2	0.1	0		value		true	false	false	false
+604	R0604_L3_Frequenz	L3 Frequenz	Hz	int32be	2	0.1	0		value		true	false	false	false
+606	R0606_Phasenwinkel_Spannung_L1_L3	Phasenwinkel Spannung L1-L3	°	int32be	2	1.0	0		value		true	false	false	false
+608	R0608_Phasenwinkel_Spannung_L2_L3	Phasenwinkel Spannung L2-L3	°	int32be	2	1.0	0		value		true	false	false	false
+610	R0610_Phasenwinkel_Spannung_L1_L2	Phasenwinkel Spannung L1-L2	°	int32be	2	1.0	0		value		true	false	false	false
+768	R0768_L1_L2_L3_Wirkenergie_Bezug	L1+L2+L3 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+770	R0770_L1_L2_L3_Wirkenergie_Einspeisung	L1+L2+L3 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+772	R0772_L1_Wirkenergie_Bezug	L1 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+774	R0774_L2_Wirkenergie_Bezug	L2 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+776	R0776_L3_Wirkenergie_Bezug	L3 Wirkenergie - Bezug	kWh	uint32be	2	0.001	0		value		true	false	false	false
+778	R0778_L1_Wirkenergie_Einspeisung	L1 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+780	R0780_L2_Wirkenergie_Einspeisung	L2 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+782	R0782_L3_Wirkenergie_Einspeisung	L3 Wirkenergie - Einspeisung	kWh	uint32be	2	0.001	0		value		true	false	false	false
+784	R0784_L1_Blindenergie_Induktiv	L1 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+786	R0786_L2_Blindenergie_Induktiv	L2 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+788	R0788_L3_Blindenergie_Induktiv	L3 Blindenergie - Induktiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+790	R0790_L1_Blindenergie_Kapazitiv	L1 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+792	R0792_L2_Blindenergie_Kapazitiv	L2 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+794	R0794_L3_Blindenergie_Kapazitiv	L3 Blindenergie - Kapazitiv	kvarh	uint32be	2	0.001	0		value		true	false	false	false
+796	R0796_L1_Strom	L1 Strom	A	int32be	2	0.001	0		value		true	false	false	false
+798	R0798_L1_Spannung	L1 Spannung	V	int32be	2	0.001	0		value		true	false	false	false
+800	R0800_L2_Strom	L2 Strom	A	int32be	2	0.001	0		value		true	false	false	false
+802	R0802_L2_Spannung	L2 Spannung	V	int32be	2	0.001	0		value		true	false	false	false
+804	R0804_L3_Strom	L3 Strom	A	int32be	2	0.001	0		value		true	false	false	false
+806	R0806_L3_Spannung	L3 Spannung	V	int32be	2	0.001	0		value		true	false	false	false
+808	R0808_THD_L1_Spannung	THD* L1 Spannung	%	int32be	2	0.001	0		value		true	false	false	false
+810	R0810_THD_L1_Strom	THD* L1 Strom	%	int32be	2	0.001	0		value		true	false	false	false
+812	R0812_THD_L2_Spannung	THD* L2 Spannung	%	int32be	2	0.001	0		value		true	false	false	false
+814	R0814_THD_L2_Strom	THD* L2 Strom	%	int32be	2	0.001	0		value		true	false	false	false
+816	R0816_THD_L3_Spannung	THD* L3 Spannung	%	int32be	2	0.001	0		value		true	false	false	false
+818	R0818_THD_L3_Strom	THD* L3 Strom	%	int32be	2	0.001	0		value		true	false	false	false
+820	R0820_Powerfaktor_L1	Powerfaktor L1		int32be	2	0.001	0		value		true	false	false	false
+822	R0822_Powerfaktor_L2	Powerfaktor L2		int32be	2	0.001	0		value		true	false	false	false
+824	R0824_Powerfaktor_L3	Powerfaktor L3		int32be	2	0.001	0		value		true	false	false	false

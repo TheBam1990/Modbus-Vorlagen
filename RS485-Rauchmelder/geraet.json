@@ -1,0 +1,205 @@
+{
+  "manufacturer": "Nicht eindeutig identifiziert; AliExpress-Angebot",
+  "model": "RS485-Rauchmelder mit Temperatur und Feuchte",
+  "variant_scope": "Getestete Temperatur-/Feuchtevariante; andere Variante lieferte dafür nur 0",
+  "connection": {
+    "transport": "Modbus RTU / RS485; via passendem Gateway auch Modbus TCP",
+    "unit_id_tested": 1,
+    "baudrate_tested": 9600,
+    "parity_tested": "N",
+    "data_bits": 8,
+    "stop_bits": 1,
+    "recommended_poll_ms": 5000,
+    "recommended_timeout_ms": 2000,
+    "recommended_gap_ms": 300,
+    "recommended_max_block": 8
+  },
+  "sources": [
+    {
+      "url": "https://de.aliexpress.com/item/1005012523878171.html",
+      "description": "Produktzuordnung; bereitgestellte Register- und Anschlussgrafik"
+    },
+    {
+      "description": "Reine Leseprüfung und beobachteter Alarmtest vom 24.12.2026; keine privaten Messprotokolle veröffentlicht."
+    }
+  ],
+  "addressing": "zero-based-protocol-address; ioBroker showAliases=false",
+  "profiles": [
+    {
+      "file": "holding-registers.tsv",
+      "function_code": 3,
+      "evidence": "Dokumentiert und/oder am Gerät gelesen; Diagnose 6/112 nur empirisch",
+      "registers": [
+        {
+          "address": 0,
+          "name": "Rauch_Rohwert",
+          "description": "Rauchmesswert; Einheit nicht vom Hersteller bestätigt",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 1,
+          "name": "Temperatur",
+          "description": "Temperatur, Skalierung 0.01 anhand plausibler Livewerte",
+          "data_type": "int16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "°C",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 2,
+          "name": "Luftfeuchte",
+          "description": "Relative Luftfeuchte, Skalierung 0.01 anhand plausibler Livewerte",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 0.01,
+          "offset": 0,
+          "unit": "%",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 3,
+          "name": "Alarmstatus",
+          "description": "Rauchstatus; beobachtet 0=kein Alarm, 1=Alarm",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 6,
+          "name": "Diagnose_R006_Rohwert",
+          "description": "Im Lesetest beantwortet; Herstellerbedeutung unbekannt, keine Sensorzuordnung; Adresse ab 0: 6",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 102,
+          "name": "Geraeteadresse",
+          "description": "Modbus-Geräteadresse",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 103,
+          "name": "Baudratencode",
+          "description": "Baudratencode; 3 bei Betrieb mit 9600 Baud",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 107,
+          "name": "Rauch_Korrektur",
+          "description": "Rauchkorrektur laut Registerliste",
+          "data_type": "int16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 108,
+          "name": "Temperatur_Korrektur_Rohwert",
+          "description": "Temperaturkorrektur laut Registerliste; Skalierung unbestätigt",
+          "data_type": "int16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 109,
+          "name": "Feuchte_Korrektur_Rohwert",
+          "description": "Feuchtekorrektur laut Registerliste; Skalierung unbestätigt",
+          "data_type": "int16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 111,
+          "name": "Alarmschwelle",
+          "description": "Alarmschwelle laut Registerliste",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 112,
+          "name": "Diagnose_R112_Rohwert",
+          "description": "Im Lesetest beantwortet; Herstellerbedeutung unbekannt, keine Sensorzuordnung; Adresse ab 0: 112",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        },
+        {
+          "address": 121,
+          "name": "Alarm_Ruecksetzzeit_Rohwert",
+          "description": "Alarm-Rücksetzzeit; Zeiteinheit unbestätigt",
+          "data_type": "uint16be",
+          "length": 1,
+          "factor": 1.0,
+          "offset": 0,
+          "unit": "",
+          "formula": "",
+          "poll": true,
+          "writable": false
+        }
+      ]
+    }
+  ]
+}

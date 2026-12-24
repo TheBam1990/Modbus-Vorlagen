@@ -1,0 +1,50 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+0	R00000_Aktueller_RMS_Wert_Strom_L1_Feld1	Aktueller RMS-Wert Strom L1 Feld1	A	uint16be	1	1	0		value		true	false	false	false
+11	R00011_Aktuelle_Frequenz_der_Spannung_auf_Phase_L1_Feld1	Aktuelle Frequenz der Spannung auf Phase L1 Feld1	Hz	uint16be	1	0.01	0		value		true	false	false	false
+12	R00012_Aktueller_RMS_Wert_Spannung_L1_Feld1	Aktueller RMS-Wert Spannung L1 Feld1	kV	uint16be	1	0.1	0		value		true	false	false	false
+18	R00018_Aktueller_cos_auf_Phase_L1_Feld1	Aktueller cos φ auf Phase L1 Feld1		int16be	1	0.01	0		value		true	false	false	false
+65	R00065_Aktueller_RMS_Wert_Strom_L1_Feld1_gerichtet	Aktueller RMS-Wert Strom L1 Feld1, gerichtet	A	int16be	1	1	0		value		true	false	false	false
+70	R00070_Aktueller_RMS_Wert_Strom_L2_Feld1	Aktueller RMS-Wert Strom L2 Feld1	A	uint16be	1	1	0		value		true	false	false	false
+81	R00081_Aktuelle_Frequenz_der_Spannung_auf_Phase_L2_Feld1	Aktuelle Frequenz der Spannung auf Phase L2 Feld1	Hz	uint16be	1	0.01	0		value		true	false	false	false
+82	R00082_Aktueller_RMS_Wert_Spannung_L2_Feld1	Aktueller RMS-Wert Spannung L2 Feld1	kV	uint16be	1	0.1	0		value		true	false	false	false
+88	R00088_Aktueller_cos_auf_Phase_L2_Feld1	Aktueller cos φ auf Phase L2 Feld1		int16be	1	0.01	0		value		true	false	false	false
+135	R00135_Aktueller_RMS_Wert_Strom_L2_Feld1_gerichtet	Aktueller RMS-Wert Strom L2 Feld1, gerichtet	A	int16be	1	1	0		value		true	false	false	false
+140	R00140_Aktueller_RMS_Wert_Strom_L3_Feld1	Aktueller RMS-Wert Strom L3 Feld1	A	uint16be	1	1	0		value		true	false	false	false
+151	R00151_Aktuelle_Frequenz_der_Spannung_auf_Phase_L3_Feld1	Aktuelle Frequenz der Spannung auf Phase L3 Feld1	Hz	uint16be	1	0.01	0		value		true	false	false	false
+152	R00152_Aktueller_RMS_Wert_Spannung_L3_Feld1	Aktueller RMS-Wert Spannung L3 Feld1	kV	uint16be	1	0.1	0		value		true	false	false	false
+158	R00158_Aktueller_cos_auf_Phase_L3_Feld1	Aktueller cos φ auf Phase L3 Feld1		int16be	1	0.01	0		value		true	false	false	false
+205	R00205_Aktueller_RMS_Wert_Strom_L3_Feld1_gerichtet	Aktueller RMS-Wert Strom L3 Feld1, gerichtet	A	int16be	1	1	0		value		true	false	false	false
+216	R00216_Aktueller_RMS_Wert_Summenstrom_Nullstrom_Feld1	Aktueller RMS-Wert Summenstrom = Nullstrom Feld1		uint16be	1	1	0		value		true	false	false	false
+217	R00217_Aktueller_RMS_Wert_Summenspannung_Nullspannung_Feld1	Aktueller RMS-Wert Summenspannung = Nullspannung Feld1		uint16be	1	1	0		value		true	false	false	false
+218	R00218_Aktuelle_Leiter_Leiter_Spannung_L1_L2_Feld1	Aktuelle Leiter-Leiter Spannung L1-L2 Feld1	kV	uint16be	1	0.1	0		value		true	false	false	false
+219	R00219_Aktuelle_Leiter_Leiter_Spannung_L2_L3_Feld1	Aktuelle Leiter-Leiter Spannung L2-L3 Feld1	kV	uint16be	1	0.1	0		value		true	false	false	false
+220	R00220_Aktuelle_Leiter_Leiter_Spannung_L3_L1_Feld1	Aktuelle Leiter-Leiter Spannung L3-L1 Feld1	kV	uint16be	1	0.1	0		value		true	false	false	false
+221	R00221_Aktuelle_Leistung_P_Feld1	Aktuelle Leistung P Feld1	kW	int16be	1	1	0		value		true	false	false	false
+223	R00223_Aktuelle_Leistung_Q_Feld1	Aktuelle Leistung Q Feld1	kvar	int16be	1	1	0		value		true	false	false	false
+225	R00225_Aktuelle_Leistung_S_Feld1	Aktuelle Leistung S Feld1	kVA	uint16be	1	1	0		value		true	false	false	false
+300	R00300_Aktueller_RMS_Wert_Strom_L1_Feld2	Aktueller RMS-Wert Strom L1 Feld2	A	uint16be	1	1	0		value		true	false	false	false
+311	R00311_Aktuelle_Frequenz_der_Spannung_auf_Phase_L1_Feld2	Aktuelle Frequenz der Spannung auf Phase L1 Feld2	Hz	uint16be	1	0.01	0		value		true	false	false	false
+312	R00312_Aktueller_RMS_Wert_Spannung_L1_Feld2	Aktueller RMS-Wert Spannung L1 Feld2	kV	uint16be	1	0.1	0		value		true	false	false	false
+318	R00318_Aktueller_cos_auf_Phase_L1_Feld2	Aktueller cos φ auf Phase L1 Feld2		int16be	1	0.01	0		value		true	false	false	false
+365	R00365_Aktueller_RMS_Wert_Strom_L1_Feld2_gerichtet	Aktueller RMS-Wert Strom L1 Feld2, gerichtet	A	int16be	1	1	0		value		true	false	false	false
+370	R00370_Aktueller_RMS_Wert_Strom_L2_Feld2	Aktueller RMS-Wert Strom L2 Feld2	A	uint16be	1	1	0		value		true	false	false	false
+381	R00381_Aktuelle_Frequenz_der_Spannung_auf_Phase_L2_Feld2	Aktuelle Frequenz der Spannung auf Phase L2 Feld2	Hz	uint16be	1	0.01	0		value		true	false	false	false
+382	R00382_Aktueller_RMS_Wert_Spannung_L2_Feld2	Aktueller RMS-Wert Spannung L2 Feld2	kV	uint16be	1	0.1	0		value		true	false	false	false
+388	R00388_Aktueller_cos_auf_Phase_L2_Feld2	Aktueller cos φ auf Phase L2 Feld2		int16be	1	0.01	0		value		true	false	false	false
+435	R00435_Aktueller_RMS_Wert_Strom_L2_Feld2_gerichtet	Aktueller RMS-Wert Strom L2 Feld2, gerichtet	A	int16be	1	1	0		value		true	false	false	false
+440	R00440_Aktueller_RMS_Wert_Strom_L3_Feld2	Aktueller RMS-Wert Strom L3 Feld2	A	uint16be	1	1	0		value		true	false	false	false
+451	R00451_Aktuelle_Frequenz_der_Spannung_auf_Phase_L3_Feld2	Aktuelle Frequenz der Spannung auf Phase L3 Feld2	Hz	uint16be	1	0.01	0		value		true	false	false	false
+452	R00452_Aktueller_RMS_Wert_Spannung_L3_Feld2	Aktueller RMS-Wert Spannung L3 Feld2	kV	uint16be	1	0.1	0		value		true	false	false	false
+458	R00458_Aktueller_cos_auf_Phase_L3_Feld2	Aktueller cos φ auf Phase L3 Feld2		int16be	1	0.01	0		value		true	false	false	false
+505	R00505_Aktueller_RMS_Wert_Strom_L3_Feld2_gerichtet	Aktueller RMS-Wert Strom L3 Feld2, gerichtet	A	int16be	1	1	0		value		true	false	false	false
+516	R00516_Aktueller_RMS_Wert_Summenstrom_Nullstrom_Feld2	Aktueller RMS-Wert Summenstrom = Nullstrom Feld2		uint16be	1	1	0		value		true	false	false	false
+517	R00517_Aktueller_RMS_Wert_Summenspannung_Nullspannung_Feld2	Aktueller RMS-Wert Summenspannung = Nullspannung Feld2		uint16be	1	1	0		value		true	false	false	false
+518	R00518_Aktuelle_Leiter_Leiter_Spannung_L1_L2_Feld2	Aktuelle Leiter-Leiter Spannung L1-L2 Feld2	kV	uint16be	1	0.1	0		value		true	false	false	false
+519	R00519_Aktuelle_Leiter_Leiter_Spannung_L2_L3_Feld2	Aktuelle Leiter-Leiter Spannung L2-L3 Feld2	kV	uint16be	1	0.1	0		value		true	false	false	false
+520	R00520_Aktuelle_Leiter_Leiter_Spannung_L3_L1_Feld2	Aktuelle Leiter-Leiter Spannung L3-L1 Feld2	kV	uint16be	1	0.1	0		value		true	false	false	false
+521	R00521_Aktuelle_Leistung_P_Feld2	Aktuelle Leistung P Feld2	kW	int16be	1	1	0		value		true	false	false	false
+523	R00523_Aktuelle_Leistung_Q_Feld2	Aktuelle Leistung Q Feld2	kvar	int16be	1	1	0		value		true	false	false	false
+525	R00525_Aktuelle_Leistung_S_Feld2	Aktuelle Leistung S Feld2	kVA	uint16be	1	1	0		value		true	false	false	false
+6000	R06000_Zustand_Motorsteuerung_1	Zustand Motorsteuerung 1		uint16be	1	1	0		value		true	false	false	false
+6001	R06001_Zustand_Motorsteuerung_2	Zustand Motorsteuerung 2		uint16be	1	1	0		value		true	false	false	false
+6005	R06005_Aktueller_Zustand_der_Spannungskalibrierung_nur_RC_Variante	Aktueller Zustand der Spannungskalibrierung (nur RC-Variante)		uint16be	1	1	0		value		true	false	false	false

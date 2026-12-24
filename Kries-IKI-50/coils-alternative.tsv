@@ -1,0 +1,127 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+2000	R02000_Anzeige_Phase_L1_Feld1_induktiv_0_induktiv_1_kapazitiv	Anzeige Phase L1 Feld1 induktiv (0 = induktiv, 1 = kapazitiv)		uint16be	1	1	0		indicator		true	false	false	false
+2001	R02001_Anzeige_Phase_L2_Feld1_induktiv_0_induktiv_1_kapazitiv	Anzeige Phase L2 Feld1 induktiv (0 = induktiv, 1 = kapazitiv)		uint16be	1	1	0		indicator		true	false	false	false
+2002	R02002_Anzeige_Phase_L3_Feld1_induktiv_0_induktiv_1_kapazitiv	Anzeige Phase L3 Feld1 induktiv (0 = induktiv, 1 = kapazitiv)		uint16be	1	1	0		indicator		true	false	false	false
+2003	R02003_Wurde_ein_Kurzschluss_auf_Phase_L1_Feld1_erkannt	Wurde ein Kurzschluss auf Phase L1 Feld1 erkannt?		uint16be	1	1	0		indicator		true	false	false	false
+2004	R02004_Wurde_ein_Kurzschluss_auf_Phase_L2_Feld1_erkannt	Wurde ein Kurzschluss auf Phase L2 Feld1 erkannt?		uint16be	1	1	0		indicator		true	false	false	false
+2005	R02005_Wurde_ein_Kurzschluss_auf_Phase_L3_Feld1_erkannt	Wurde ein Kurzschluss auf Phase L3 Feld1 erkannt?		uint16be	1	1	0		indicator		true	false	false	false
+2006	R02006_Richtung_des_erkannten_Kurzschluss_Feld1_zur_Sammelschiene	Richtung des erkannten Kurzschluss Feld1 zur Sammelschiene		uint16be	1	1	0		indicator		true	false	false	false
+2007	R02007_Richtung_des_erkannten_Kurzschluss_Feld1_von_Sammelschiene_weg	Richtung des erkannten Kurzschluss Feld1 von Sammelschiene weg		uint16be	1	1	0		indicator		true	false	false	false
+2008	R02008_Richtung_des_erkannten_Kurzschluss_Feld1_unbekannt	Richtung des erkannten Kurzschluss Feld1 unbekannt		uint16be	1	1	0		indicator		true	false	false	false
+2009	R02009_Sammel_Erdfehler_Feld1	Sammel-Erdfehler Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2010	R02010_Erdfehler_mit_Wischer_Feld1	Erdfehler mit Wischer Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2011	R02011_Erdfehler_mit_Wattmetrik_Feld1	Erdfehler mit Wattmetrik Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2012	R02012_Pulsation_erkannt_Feld1	Pulsation erkannt Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2013	R02013_Richtung_des_erkannten_Erdfehler_Feld1_zur_Sammelschiene	Richtung des erkannten Erdfehler Feld1 zur Sammelschiene		uint16be	1	1	0		indicator		true	false	false	false
+2014	R02014_Richtung_des_erkannten_Erdfehler_Feld1_von_Sammelschiene_weg	Richtung des erkannten Erdfehler Feld1 von Sammelschiene weg		uint16be	1	1	0		indicator		true	false	false	false
+2015	R02015_Richtung_des_erkannten_Erdfehler_Feld1_unbekannt	Richtung des erkannten Erdfehler Feld1 unbekannt		uint16be	1	1	0		indicator		true	false	false	false
+2016	R02016_Sammel_Erdfehler_Feld1_als_2s_Wischer	Sammel-Erdfehler Feld1 als 2s-Wischer		uint16be	1	1	0		indicator		true	false	false	false
+2017	R02017_Grenzwertuberwachung_Feld1_U	Grenzwertüberwachung Feld1 U>		uint16be	1	1	0		indicator		true	false	false	false
+2018	R02018_Grenzwertuberwachung_Feld1_U	Grenzwertüberwachung Feld1 U>>		uint16be	1	1	0		indicator		true	false	false	false
+2019	R02019_Grenzwertuberwachung_Feld1_U	Grenzwertüberwachung Feld1 U<		uint16be	1	1	0		indicator		true	false	false	false
+2020	R02020_Grenzwertuberwachung_Feld1_U	Grenzwertüberwachung Feld1 U<<		uint16be	1	1	0		indicator		true	false	false	false
+2021	R02021_Grenzwertuberwachung_Feld1_f	Grenzwertüberwachung Feld1 f>		uint16be	1	1	0		indicator		true	false	false	false
+2022	R02022_Grenzwertuberwachung_Feld1_f	Grenzwertüberwachung Feld1 f<		uint16be	1	1	0		indicator		true	false	false	false
+2023	R02023_Grenzwertuberwachung_Feld1_Q_U	Grenzwertüberwachung Feld1 Q&U		uint16be	1	1	0		indicator		true	false	false	false
+2024	R02024_Grenzwertuberwachung_Feld1_I	Grenzwertüberwachung Feld1 I>		uint16be	1	1	0		indicator		true	false	false	false
+2025	R02025_Grenzwertuberwachung_Feld1_I	Grenzwertüberwachung Feld1 I>>		uint16be	1	1	0		indicator		true	false	false	false
+2026	R02026_Grenzwertuberwachung_Feld1_3I0	Grenzwertüberwachung Feld1 3I0>		uint16be	1	1	0		indicator		true	false	false	false
+2027	R02027_Grenzwertuberwachung_Feld1_3U0	Grenzwertüberwachung Feld1 3U0>		uint16be	1	1	0		indicator		true	false	false	false
+2028	R02028_Grenzwertuberwachung_Feld1_P	Grenzwertüberwachung Feld1 P>		uint16be	1	1	0		indicator		true	false	false	false
+2029	R02029_Slave_Funktion_aktiv	Slave Funktion aktiv		uint16be	1	1	0		indicator		true	false	false	false
+2030	R02030_Logikvariable_A	Logikvariable A		uint16be	1	1	0		indicator		true	false	false	false
+2031	R02031_Logikvariable_B	Logikvariable B		uint16be	1	1	0		indicator		true	false	false	false
+2032	R02032_Logikvariable_C	Logikvariable C		uint16be	1	1	0		indicator		true	false	false	false
+2033	R02033_Logikvariable_D	Logikvariable D		uint16be	1	1	0		indicator		true	false	false	false
+2034	R02034_Logikvariable_E	Logikvariable E		uint16be	1	1	0		indicator		true	false	false	false
+2035	R02035_Logikvariable_F	Logikvariable F		uint16be	1	1	0		indicator		true	false	false	false
+2036	R02036_Logikvariable_G	Logikvariable G		uint16be	1	1	0		indicator		true	false	false	false
+2037	R02037_Logikvariable_H	Logikvariable H		uint16be	1	1	0		indicator		true	false	false	false
+2038	R02038_Logikvariable_I	Logikvariable I		uint16be	1	1	0		indicator		true	false	false	false
+2039	R02039_Logikvariable_J	Logikvariable J		uint16be	1	1	0		indicator		true	false	false	false
+2040	R02040_Logikvariable_K	Logikvariable K		uint16be	1	1	0		indicator		true	false	false	false
+2041	R02041_Logikvariable_L	Logikvariable L		uint16be	1	1	0		indicator		true	false	false	false
+2042	R02042_Logikvariable_M	Logikvariable M		uint16be	1	1	0		indicator		true	false	false	false
+2043	R02043_Logikvariable_N	Logikvariable N		uint16be	1	1	0		indicator		true	false	false	false
+2044	R02044_Logikvariable_O	Logikvariable O		uint16be	1	1	0		indicator		true	false	false	false
+2045	R02045_Logikvariable_P	Logikvariable P		uint16be	1	1	0		indicator		true	false	false	false
+2046	R02046_Logikvariable_Q	Logikvariable Q		uint16be	1	1	0		indicator		true	false	false	false
+2047	R02047_Logikvariable_R	Logikvariable R		uint16be	1	1	0		indicator		true	false	false	false
+2048	R02048_Logikvariable_S	Logikvariable S		uint16be	1	1	0		indicator		true	false	false	false
+2049	R02049_Logikvariable_T	Logikvariable T		uint16be	1	1	0		indicator		true	false	false	false
+2050	R02050_Logikvariable_U	Logikvariable U		uint16be	1	1	0		indicator		true	false	false	false
+2051	R02051_Logikvariable_V	Logikvariable V		uint16be	1	1	0		indicator		true	false	false	false
+2052	R02052_Logikvariable_W	Logikvariable W		uint16be	1	1	0		indicator		true	false	false	false
+2053	R02053_Logikvariable_X	Logikvariable X		uint16be	1	1	0		indicator		true	false	false	false
+2054	R02054_Logikvariable_Y	Logikvariable Y		uint16be	1	1	0		indicator		true	false	false	false
+2055	R02055_Logikvariable_Z	Logikvariable Z		uint16be	1	1	0		indicator		true	false	false	false
+2056	R02056_Aktueller_Zustand_Relais_1	Aktueller Zustand Relais 1		uint16be	1	1	0		indicator		true	false	false	false
+2057	R02057_Aktueller_Zustand_Relais_2	Aktueller Zustand Relais 2		uint16be	1	1	0		indicator		true	false	false	false
+2058	R02058_Aktueller_Zustand_Relais_3	Aktueller Zustand Relais 3		uint16be	1	1	0		indicator		true	false	false	false
+2059	R02059_Aktueller_Zustand_Relais_4	Aktueller Zustand Relais 4		uint16be	1	1	0		indicator		true	false	false	false
+2060	R02060_Aktueller_Zustand_Relais_5	Aktueller Zustand Relais 5		uint16be	1	1	0		indicator		true	false	false	false
+2061	R02061_Aktueller_Zustand_Relais_6	Aktueller Zustand Relais 6		uint16be	1	1	0		indicator		true	false	false	false
+2068	R02068_Motorsteuerung_1_Fehler	Motorsteuerung 1 Fehler		uint16be	1	1	0		indicator		true	false	false	false
+2069	R02069_Motorsteuerung_2_Fehler	Motorsteuerung 2 Fehler		uint16be	1	1	0		indicator		true	false	false	false
+2070	R02070_Motorsteuerung_1_Endlage_Ein	Motorsteuerung 1 Endlage Ein		uint16be	1	1	0		indicator		true	false	false	false
+2071	R02071_Motorsteuerung_1_Endlage_Aus	Motorsteuerung 1 Endlage Aus		uint16be	1	1	0		indicator		true	false	false	false
+2074	R02074_Motorsteuerung_2_Endlage_Ein	Motorsteuerung 2 Endlage Ein		uint16be	1	1	0		indicator		true	false	false	false
+2075	R02075_Motorsteuerung_2_Endlage_Aus	Motorsteuerung 2 Endlage Aus		uint16be	1	1	0		indicator		true	false	false	false
+2078	R02078_Anzeige_Ausloser_1	Anzeige Auslöser 1		uint16be	1	1	0		indicator		true	false	false	false
+2079	R02079_Anzeige_Ausloser_2	Anzeige Auslöser 2		uint16be	1	1	0		indicator		true	false	false	false
+2080	R02080_Anzeige_Ausloser_1_Fehler	Anzeige Auslöser 1 Fehler		uint16be	1	1	0		indicator		true	false	false	false
+2081	R02081_Anzeige_Ausloser_2_Fehler	Anzeige Auslöser 2 Fehler		uint16be	1	1	0		indicator		true	false	false	false
+2082	R02082_Transiente_Storung_Angeregt_Feld1	Transiente Störung Angeregt Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2083	R02083_Transiente_Storung_Warnung_Feld1	Transiente Störung Warnung Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2084	R02084_Transiente_Storung_zur_Sammelschiene_Feld1	Transiente Störung zur Sammelschiene Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2085	R02085_Transiente_Storung_von_Sammelschiene_weg_Feld1	Transiente Störung von Sammelschiene weg Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2086	R02086_Transiente_Storung_unbekannt_Feld1	Transiente Störung unbekannt Feld1		uint16be	1	1	0		indicator		true	false	false	false
+2087	R02087_Erdfehler_mit_Wattmetrik_Feld1_vgl_2011_selbst_zurucksetzend	Erdfehler mit Wattmetrik Feld1 (vgl. 2011), selbst-zurücksetzend		uint16be	1	1	0		indicator		true	false	false	false
+2088	R02088_24h_Anteil_ist_groer_als_die_Schwelle_aktuell_95	24h Anteil ist größer als die Schwelle (aktuell 95%)		uint16be	1	1	0		indicator		true	false	false	false
+2300	R02300_Anzeige_Phase_L1_Feld2_induktiv_0_induktiv_1_kapazitiv	Anzeige Phase L1 Feld2 induktiv (0 = induktiv, 1 = kapazitiv)		uint16be	1	1	0		indicator		true	false	false	false
+2301	R02301_Anzeige_Phase_L2_Feld2_induktiv_0_induktiv_1_kapazitiv	Anzeige Phase L2 Feld2 induktiv (0 = induktiv, 1 = kapazitiv)		uint16be	1	1	0		indicator		true	false	false	false
+2302	R02302_Anzeige_Phase_L3_Feld2_induktiv_0_induktiv_1_kapazitiv	Anzeige Phase L3 Feld2 induktiv (0 = induktiv, 1 = kapazitiv)		uint16be	1	1	0		indicator		true	false	false	false
+2303	R02303_Wurde_ein_Kurzschluss_auf_Phase_L1_Feld2_erkannt	Wurde ein Kurzschluss auf Phase L1 Feld2 erkannt?		uint16be	1	1	0		indicator		true	false	false	false
+2304	R02304_Wurde_ein_Kurzschluss_auf_Phase_L2_Feld2_erkannt	Wurde ein Kurzschluss auf Phase L2 Feld2 erkannt?		uint16be	1	1	0		indicator		true	false	false	false
+2305	R02305_Wurde_ein_Kurzschluss_auf_Phase_L3_Feld2_erkannt	Wurde ein Kurzschluss auf Phase L3 Feld2 erkannt?		uint16be	1	1	0		indicator		true	false	false	false
+2306	R02306_Richtung_des_erkannten_Kurzschluss_Feld2_zur_Sammelschiene	Richtung des erkannten Kurzschluss Feld2 zur Sammelschiene		uint16be	1	1	0		indicator		true	false	false	false
+2307	R02307_Richtung_des_erkannten_Kurzschluss_Feld2_von_Sammelschiene_weg	Richtung des erkannten Kurzschluss Feld2 von Sammelschiene weg		uint16be	1	1	0		indicator		true	false	false	false
+2308	R02308_Richtung_des_erkannten_Kurzschluss_Feld2_unbekannt	Richtung des erkannten Kurzschluss Feld2 unbekannt		uint16be	1	1	0		indicator		true	false	false	false
+2309	R02309_Sammel_Erdfehler_Feld2	Sammel-Erdfehler Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2310	R02310_Erdfehler_mit_Wischer_Feld2	Erdfehler mit Wischer Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2311	R02311_Erdfehler_mit_Wattmetrik_Feld2	Erdfehler mit Wattmetrik Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2312	R02312_Pulsation_erkannt_Feld2	Pulsation erkannt Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2313	R02313_Richtung_des_erkannten_Erdfehler_Feld2_zur_Sammelschiene	Richtung des erkannten Erdfehler Feld2 zur Sammelschiene		uint16be	1	1	0		indicator		true	false	false	false
+2314	R02314_Richtung_des_erkannten_Erdfehler_Feld2_von_Sammelschiene_weg	Richtung des erkannten Erdfehler Feld2 von Sammelschiene weg		uint16be	1	1	0		indicator		true	false	false	false
+2315	R02315_Richtung_des_erkannten_Erdfehler_Feld2_unbekannt	Richtung des erkannten Erdfehler Feld2 unbekannt		uint16be	1	1	0		indicator		true	false	false	false
+2316	R02316_Sammel_Erdfehler_Feld2_als_2s_Wischer	Sammel-Erdfehler Feld2 als 2s-Wischer		uint16be	1	1	0		indicator		true	false	false	false
+2317	R02317_Grenzwertuberwachung_Feld2_U	Grenzwertüberwachung Feld2 U>		uint16be	1	1	0		indicator		true	false	false	false
+2318	R02318_Grenzwertuberwachung_Feld2_U	Grenzwertüberwachung Feld2 U>>		uint16be	1	1	0		indicator		true	false	false	false
+2319	R02319_Grenzwertuberwachung_Feld2_U	Grenzwertüberwachung Feld2 U<		uint16be	1	1	0		indicator		true	false	false	false
+2320	R02320_Grenzwertuberwachung_Feld2_U	Grenzwertüberwachung Feld2 U<<		uint16be	1	1	0		indicator		true	false	false	false
+2321	R02321_Grenzwertuberwachung_Feld2_f	Grenzwertüberwachung Feld2 f>		uint16be	1	1	0		indicator		true	false	false	false
+2322	R02322_Grenzwertuberwachung_Feld2_f	Grenzwertüberwachung Feld2 f<		uint16be	1	1	0		indicator		true	false	false	false
+2323	R02323_Grenzwertuberwachung_Feld2_Q_U	Grenzwertüberwachung Feld2 Q&U		uint16be	1	1	0		indicator		true	false	false	false
+2324	R02324_Grenzwertuberwachung_Feld2_I	Grenzwertüberwachung Feld2 I>		uint16be	1	1	0		indicator		true	false	false	false
+2325	R02325_Grenzwertuberwachung_Feld2_I	Grenzwertüberwachung Feld2 I>>		uint16be	1	1	0		indicator		true	false	false	false
+2326	R02326_Grenzwertuberwachung_Feld2_3I0	Grenzwertüberwachung Feld2 3I0>		uint16be	1	1	0		indicator		true	false	false	false
+2327	R02327_Grenzwertuberwachung_Feld2_3U0	Grenzwertüberwachung Feld2 3U0>		uint16be	1	1	0		indicator		true	false	false	false
+2328	R02328_Grenzwertuberwachung_Feld2_P	Grenzwertüberwachung Feld2 P>		uint16be	1	1	0		indicator		true	false	false	false
+2382	R02382_Transiente_Storung_Angeregt_Feld2	Transiente Störung Angeregt Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2383	R02383_Transiente_Storung_Warnung_Feld2	Transiente Störung Warnung Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2384	R02384_Transiente_Storung_zur_Sammelschiene_Feld2	Transiente Störung zur Sammelschiene Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2385	R02385_Transiente_Storung_von_Sammelschiene_weg_Feld2	Transiente Störung von Sammelschiene weg Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2386	R02386_Transiente_Storung_unbekannt_Feld2	Transiente Störung unbekannt Feld2		uint16be	1	1	0		indicator		true	false	false	false
+2387	R02387_Erdfehler_mit_Wattmetrik_Feld2_vgl_2011_selbst_zurucksetzend	Erdfehler mit Wattmetrik Feld2 (vgl. 2011), selbst-zurücksetzend		uint16be	1	1	0		indicator		true	false	false	false
+6002	R06002_Spannungs_Kalibrierung_gestartet_nur_RC_Variante	Spannungs-Kalibrierung gestartet? (nur RC-Variante)		uint16be	1	1	0		indicator		true	false	false	false
+6003	R06003_Spannungs_Kalibrierung_erfolgreich_nur_RC_Variante	Spannungs-Kalibrierung erfolgreich? (nur RC-Variante)		uint16be	1	1	0		indicator		true	false	false	false
+6004	R06004_Spannungs_Kalibrierung_fehlerhaft_nur_RC_Variante	Spannungs-Kalibrierung fehlerhaft? (nur RC-Variante)		uint16be	1	1	0		indicator		true	false	false	false
+32000	R32000_Kurzschluss_I_oder_Erdschluss_Ie_erkannt_Richtung_von_Sammelschiene_weg_als_Wischer	Kurzschluss (I>>) oder Erdschluss (Ie>>) erkannt, Richtung von Sammelschiene weg (als Wischer)		uint16be	1	1	0		indicator		true	false	false	false
+32001	R32001_Kurzschluss_I_oder_Erdschluss_Ie_erkannt_Richtung_zur_Sammelschiene_als_Wischer	Kurzschluss (I>>) oder Erdschluss (Ie>>) erkannt, Richtung zur Sammelschiene (als Wischer)		uint16be	1	1	0		indicator		true	false	false	false
+32002	R32002_Erdschluss_Wischer_erkannt_Richtung_von_Sammelschiene_weg_als_Wischer	Erdschluss Wischer erkannt, Richtung von Sammelschiene weg (als Wischer)		uint16be	1	1	0		indicator		true	false	false	false
+32003	R32003_Erdschluss_Wattmetrik_erkannt_Richtung_von_Sammelschiene_weg_als_Wischer	Erdschluss Wattmetrik erkannt, Richtung von Sammelschiene weg (als Wischer)		uint16be	1	1	0		indicator		true	false	false	false
+32004	R32004_Richtung_des_erkannten_Erdschluss_Wischer_oder_Wattmetrik_von_Sammelschiene_weg	Richtung des erkannten Erdschluss Wischer oder Wattmetrik von Sammelschiene weg		uint16be	1	1	0		indicator		true	false	false	false
+32005	R32005_Logik_Variable_X_vgl_Register_2053_Muss_fur_gewunschte_Funktion_in_Logik_parametriert_werden_digitale	"Logik Variable X, vgl. Register 2053. Muss für gewünschte Funktion in Logik parametriert werden. (""digitale"		uint16be	1	1	0		indicator		true	false	false	false
+32006	R32006_Logik_Variable_Y_vgl_Register_2054_Muss_fur_gewunschte_Funktion_in_Logik_parametriert_werden_digitale	"Logik Variable Y, vgl. Register 2054. Muss für gewünschte Funktion in Logik parametriert werden. (""digitale"		uint16be	1	1	0		indicator		true	false	false	false
+32007	R32007_Logik_Variable_Z_vgl_Register_2055_Muss_fur_gewunschte_Funktion_in_Logik_parametriert_werden_digitale	"Logik Variable Z, vgl. Register 2055. Muss für gewünschte Funktion in Logik parametriert werden. (""digitale"		uint16be	1	1	0		indicator		true	false	false	false
+32008	R32008_Erdschluss_Wischer_erkannt_Richtung_zur_Sammelschiene_als_Wischer	Erdschluss Wischer erkannt, Richtung zur Sammelschiene (als Wischer)		uint16be	1	1	0		indicator		true	false	false	false

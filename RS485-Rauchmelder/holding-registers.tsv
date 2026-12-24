@@ -1,0 +1,14 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+0	Rauch_Rohwert	Rauchmesswert; Einheit nicht vom Hersteller bestätigt		uint16be	1	1.0	0		value		true	false	false	false
+1	Temperatur	Temperatur, Skalierung 0.01 anhand plausibler Livewerte	°C	int16be	1	0.01	0		value		true	false	false	false
+2	Luftfeuchte	Relative Luftfeuchte, Skalierung 0.01 anhand plausibler Livewerte	%	uint16be	1	0.01	0		value		true	false	false	false
+3	Alarmstatus	Rauchstatus; beobachtet 0=kein Alarm, 1=Alarm		uint16be	1	1.0	0		value		true	false	false	false
+6	Diagnose_R006_Rohwert	Im Lesetest beantwortet; Herstellerbedeutung unbekannt, keine Sensorzuordnung; Adresse ab 0: 6		uint16be	1	1.0	0		value		true	false	false	false
+102	Geraeteadresse	Modbus-Geräteadresse		uint16be	1	1.0	0		value		true	false	false	false
+103	Baudratencode	Baudratencode; 3 bei Betrieb mit 9600 Baud		uint16be	1	1.0	0		value		true	false	false	false
+107	Rauch_Korrektur	Rauchkorrektur laut Registerliste		int16be	1	1.0	0		value		true	false	false	false
+108	Temperatur_Korrektur_Rohwert	Temperaturkorrektur laut Registerliste; Skalierung unbestätigt		int16be	1	1.0	0		value		true	false	false	false
+109	Feuchte_Korrektur_Rohwert	Feuchtekorrektur laut Registerliste; Skalierung unbestätigt		int16be	1	1.0	0		value		true	false	false	false
+111	Alarmschwelle	Alarmschwelle laut Registerliste		uint16be	1	1.0	0		value		true	false	false	false
+112	Diagnose_R112_Rohwert	Im Lesetest beantwortet; Herstellerbedeutung unbekannt, keine Sensorzuordnung; Adresse ab 0: 112		uint16be	1	1.0	0		value		true	false	false	false
+121	Alarm_Ruecksetzzeit_Rohwert	Alarm-Rücksetzzeit; Zeiteinheit unbestätigt		uint16be	1	1.0	0		value		true	false	false	false

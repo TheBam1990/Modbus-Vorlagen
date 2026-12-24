@@ -1,0 +1,35 @@
+_address	name	description	unit	type	len	factor	offset	formula	role	room	poll	wp	cw	isScale
+1	product_type	Produkttyp		uint16be	1	1.0	0		value		true	false	false	false
+2	software_version	Softwareversion		uint16be	1	1.0	0		value		true	false	false	false
+3	hardware_version	Hardwareversion		uint16be	1	1.0	0		value		true	false	false	false
+4	serial_number_0	Seriennummer Teil 0		uint16be	1	1.0	0		value		true	false	false	false
+5	serial_number_1	Seriennummer Teil 1		uint16be	1	1.0	0		value		true	false	false	false
+6	serial_number_2	Seriennummer Teil 2		uint16be	1	1.0	0		value		true	false	false	false
+7	serial_number_3	Seriennummer Teil 3		uint16be	1	1.0	0		value		true	false	false	false
+9	handle_status	Status Griff / Schloss / manuell		uint16be	1	1.0	0		value		true	false	false	false
+10	protection_flags	Schutz-Flags		uint16be	1	1.0	0		value		true	false	false	false
+11	alarm_flags	Alarm-Flags		uint16be	1	1.0	0		value		true	false	false	false
+12	error_flags	Fehler-Flags		uint16be	1	1.0	0		value		true	false	false	false
+14	breaker_type	Leistungsschalter-Typ		uint16be	1	1.0	0	x==1?'Einphasig':x==3?'Dreiphasig':'Unbekannt'	value		true	false	false	false
+15	leakage_selftest_result	Ergebnis Selbsttest Fehlerstrom		uint16be	1	1.0	0	x==0?'Kein Test':x==1?'Erfolgreich':x==2?'Fehlgeschlagen':'Unbekannt'	value		true	false	false	false
+16	frequency	Netzfrequenz	Hz	uint16be	1	0.01	0		value		true	false	false	false
+17	leakage_current	Fehlerstrom	mA	uint16be	1	1.0	0		value		true	false	false	false
+18	voltage_a_Rohwort_0	Spannung Phase A; Rohwort 0 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+19	voltage_a_Rohwort_1	Spannung Phase A; Rohwort 1 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+24	current_a_Rohwort_0	Strom Phase A; Rohwort 0 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+25	current_a_Rohwort_1	Strom Phase A; Rohwort 1 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+30	active_power_a_Rohwort_0	Wirkleistung Phase A; Rohwort 0 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+31	active_power_a_Rohwort_1	Wirkleistung Phase A; Rohwort 1 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+36	reactive_power_a_Rohwort_0	Blindleistung Phase A; Rohwort 0 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+37	reactive_power_a_Rohwort_1	Blindleistung Phase A; Rohwort 1 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+42	apparent_power_a_Rohwort_0	Scheinleistung Phase A; Rohwort 0 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+43	apparent_power_a_Rohwort_1	Scheinleistung Phase A; Rohwort 1 von 2, ursprünglicher uint16/len2-Konflikt; Wortfolge und Skalierung nicht bestätigt		uint16be	1	1	0		value		true	false	false	false
+48	energy_a	Energie Phase A	kWh	uint32be	2	0.001	0		value		true	false	false	false
+54	pf_a	Leistungsfaktor Phase A		uint16be	1	1.0	0		value		true	false	false	false
+58	temp_n	Temperatur Neutralleiter	°C	uint16be	1	0.1	0		value		true	false	false	false
+59	temp_a	Temperatur Phase A	°C	uint16be	1	0.1	0		value		true	false	false	false
+62	energy_total	Gesamtenergie	kWh	uint32be	2	0.001	0		value		true	false	false	false
+64	switch_count	Schaltzyklen gesamt		uint16be	1	1.0	0		value		true	false	false	false
+116	active_power_total	Gesamt-Wirkleistung	W	uint32be	2	1.0	0		value		true	false	false	false
+119	leakage_function	Fehlerstromfunktion		uint16be	1	1.0	0	x==1?'RCBO mit Fehlerstrom':x==2?'MCB ohne Fehlerstrom':'Unbekannt'	value		true	false	false	false
+81	rated_current_optional	Nennstrom laut Bestandsvorlage; Lesen vor Nutzung am Modell bestätigen	A	uint16be	1	0.1	0		value		false	false	false	false

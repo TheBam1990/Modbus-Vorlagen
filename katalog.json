@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "devices": [
+    {
+      "directory": "Arex-TQ",
+      "manufacturer": "TytanQ / aREX",
+      "model": "TytanQ aREX",
+      "profiles": [
+        {
+          "file": "holding-registers.tsv",
+          "function_code": 3,
+          "register_count": 172
+        }
+      ]
+    },
+    {
+      "directory": "Gacia-LS-2pol-B16",
+      "manufacturer": "Gacia",
+      "model": "LS-Schalter, zweipolig, Charakteristik B, 16 A",
+      "profiles": [
+        {
+          "file": "holding-registers.tsv",
+          "function_code": 3,
+          "register_count": 34
+        }
+      ]
+    },
+    {
+      "directory": "Kries-IKI-50",
+      "manufacturer": "Kries Energietechnik",
+      "model": "IKI-50",
+      "profiles": [
+        {
+          "file": "holding-registers.tsv",
+          "function_code": 3,
+          "register_count": 49
+        },
+        {
+          "file": "discrete-inputs.tsv",
+          "function_code": 2,
+          "register_count": 126
+        },
+        {
+          "file": "coils-alternative.tsv",
+          "function_code": 1,
+          "register_count": 126
+        }
+      ]
+    },
+    {
+      "directory": "RS485-Rauchmelder",
+      "manufacturer": "Nicht eindeutig identifiziert; AliExpress-Angebot",
+      "model": "RS485-Rauchmelder mit Temperatur und Feuchte",
+      "profiles": [
+        {
+          "file": "holding-registers.tsv",
+          "function_code": 3,
+          "register_count": 13
+        }
+      ]
+    }
+  ]
+}
